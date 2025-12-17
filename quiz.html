@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Add to Cart Animation</title>
+  <style>
+    .cart-btn {
+      padding: 12px 24px;
+      font-size: 16px;
+      background-color: #28a745;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background-color 0.3s ease, transform 0.3s ease;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .cart-btn:active {
+      transform: scale(0.95);
+    }
+
+    .cart-btn.added {
+      background-color: #218838;
+    }
+
+    .cart-btn::after {
+      content: "✓ Added!";
+      color: white;
+      position: absolute;
+      left: 0;
+      right: 0;
+      opacity: 0;
+      top: 50%;
+      transform: translateY(-50%);
+      transition: opacity 0.3s ease;
+      font-weight: bold;
+    }
+
+    .cart-btn.added::after {
+      opacity: 1;
+    }
+
+    .cart-btn.added span {
+      display: none;
+    }
+  </style>
+</head>
+<body>
+
+  <button id="cartButton" class="cart-btn">
+    <span>Add to Cart</span>
+  </button>
+
+  <script>
+    const cartButton = document.getElementById('cartButton');
+
+    cartButton.addEventListener('click', () => {
+      cartButton.classList.add('added');
+
+      setTimeout(() => {
+        cartButton.classList.remove('added');
+      }, 2000);
+    });
+  </script>
+
+</body>
+</html>
+

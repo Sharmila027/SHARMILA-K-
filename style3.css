@@ -1,0 +1,23 @@
+.header{
+    min-height: 105vh;
+    width: 100%;
+    text-align: center;
+    overflow-y: auto;
+    background-image: url(choreo.jpeg);
+    background-position: center;
+    background-size: cover;
+    
+
+
+    h2{
+        color: burlywood;
+        
+    }
+    h1{
+        color: pink;
+        
+    }
+     h1{
+        color: palevioletred;
+        
+    }

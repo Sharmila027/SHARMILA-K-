@@ -1,0 +1,56 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f0f0f0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-image: url(timer3.jpg);
+    background-size: cover;
+  }
+  
+  .countdown-container {
+    background: #fff;
+    padding: 40px;
+    border-radius: 12px;
+    text-align: center;
+  }
+  .countdown {
+    display: flex;
+    gap: 20px;
+  }
+  
+  .flipdown {
+    text-align: center;
+    margin-top: 20px;
+  }
+  
+  .flipdown .label {
+    font-size: 14px;
+    margin-top: 5px;
+    color: #bbb;
+  }
+  
+  .flipdown {
+    border-radius: 8px;
+    padding: 10px;
+    font-size: 15px;
+    font-weight: bold;
+    width: 25px;
+    text-align: center;
+    transition: transform 0.1s ease-in-out;
+  }
+  
+  .flip.animate {
+    transform: rotateX(360deg);
+  }
+  
+  h2 {
+    margin-bottom: 20px;
+    font-size: 28px;
+    color: #333;
+  }
+ 
+ 
+  
+ 
